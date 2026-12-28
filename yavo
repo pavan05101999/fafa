@@ -1,0 +1,13 @@
+Get started with Pipeline, which covers how to define a Jenkins Pipeline (your Pipeline) through the classic UI or in SCM.
+
+Create and use a Jenkinsfile, which covers use-case scenarios on how to craft and construct your Jenkinsfile.
+
+Work with branches and pull requests.
+
+Use Docker with Pipeline, covering how Jenkins can invoke Docker containers on agents/nodes (from a Jenkinsfile) to build your Pipeline projects.
+
+Extend Pipeline with shared libraries.
+
+Use different development tools to facilitate the creation of your Pipeline.
+
+Work with Pipeline syntax, which provides a comprehensive reference of all Declarative Pipeline syntax.
