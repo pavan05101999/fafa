@@ -1,0 +1,5 @@
+Direct use of kubectl and YAML files to configure certain aspects of the deployment.
+
+Use of the helm tool and Helm Chart files to manage a whole ecosystem. For example, both the controller AND a population of agents where actual work happens.
+
+Further use of the Jenkins Operator to manage operations for Jenkins on Kubernetes in the cluster.
