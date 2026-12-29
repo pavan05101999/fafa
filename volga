@@ -9,3 +9,8 @@ firewall-cmd $SERV --add-port=$YOURPORT/tcp
 firewall-cmd $PERM --add-service=jenkins
 firewall-cmd --zone=public --add-service=http --permanent
 firewall-cmd --reload
+Linux is Open Source which means its available free of cost.
+Linux is one of the most widely used Operating Systems.
+Linux has a great Community Support and Collaboration.
+Linux can be used for Cloud Computing, Application Development and Programming.
+Linux is very good in demand and ensures high salary
